@@ -3,12 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Andrii Kohut — Software Engineer</title>
-  <meta name="description" content="Andrii Kohut — Forward Deployed Engineer at Stronghold AI in Lviv. ~15 years shipping backend systems, security &amp; infra tooling in Python, JS, Go, and AI-assisted systems utilities.">
+  <title>Andrii Kohut — Software Engineer | Python, Go, Infra &amp; AI</title>
+  <meta name="description" content="Andrii Kohut — Forward Deployed Engineer at Stronghold AI in Lviv. ~15 years shipping backend, security &amp; infra systems in Python, JS, Go, Rust &amp; AI.">
   <meta name="author" content="Andrii Kohut">
+  <meta name="google-site-verification" content="Crai98VFB5q086usyEy0Fy5CKhm19-p1hE8SyXaEG8k">
   <meta name="theme-color" content="#0b0b0e">
   <link rel="canonical" href="https://andriykohut.github.io/">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
   <!-- OpenGraph -->
   <meta property="og:type" content="website">
@@ -19,13 +22,14 @@
   <meta property="og:image" content="https://andriykohut.github.io/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Andrii Kohut — Midnight Risograph portfolio preview">
+  <meta property="og:image:alt" content="Andrii Kohut — Software Engineer in Lviv (Python, JavaScript, Go, AI-assisted systems tooling)">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Andrii Kohut — Software Engineer">
   <meta name="twitter:description" content="Forward Deployed Engineer @ Stronghold AI · Python, JS, Go &amp; AI-assisted development · Lviv, Ukraine.">
   <meta name="twitter:image" content="https://andriykohut.github.io/og-image.png">
+  <meta name="twitter:image:alt" content="Andrii Kohut — Software Engineer in Lviv (Python, JavaScript, Go, AI-assisted systems tooling)">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,24 +41,139 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Andrii Kohut",
-    "url": "https://andriykohut.github.io/",
-    "image": "https://andriykohut.github.io/og-image.png",
-    "email": "mailto:kogut.andriy@gmail.com",
-    "jobTitle": "Forward Deployed Engineer",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Stronghold AI"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Lviv",
-      "addressCountry": "UA"
-    },
-    "sameAs": [
-      "https://github.com/andriykohut",
-      "https://www.linkedin.com/in/akohut"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://andriykohut.github.io/#website",
+        "url": "https://andriykohut.github.io/",
+        "name": "Andrii Kohut",
+        "inLanguage": "en",
+        "author": {
+          "@id": "https://andriykohut.github.io/#person"
+        }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://andriykohut.github.io/#profilepage",
+        "url": "https://andriykohut.github.io/",
+        "name": "Andrii Kohut — Software Engineer",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://andriykohut.github.io/#website"
+        },
+        "mainEntity": {
+          "@id": "https://andriykohut.github.io/#person"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://andriykohut.github.io/#person",
+        "name": "Andrii Kohut",
+        "alternateName": [
+          "Andriy Kohut",
+          "Andriy Kogut",
+          "Andrii Kogut",
+          "Андрій Когут"
+        ],
+        "url": "https://andriykohut.github.io/",
+        "image": "https://andriykohut.github.io/og-image.png",
+        "email": "mailto:kogut.andriy@gmail.com",
+        "jobTitle": "Forward Deployed Engineer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Stronghold AI"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Lviv Institute of Banking"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Lviv",
+          "addressCountry": "UA"
+        },
+        "knowsLanguage": ["uk", "en"],
+        "knowsAbout": [
+          "Python",
+          "JavaScript",
+          "Go",
+          "Rust",
+          "TypeScript",
+          "C#",
+          "Backend Engineering",
+          "Site Infrastructure",
+          "Web Security",
+          "AI-Assisted Software Engineering",
+          "Linux",
+          "Networking"
+        ],
+        "sameAs": [
+          "https://github.com/andriykohut",
+          "https://www.linkedin.com/in/akohut"
+        ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "hawse",
+        "description": "Reverse TCP and UDP tunnel over QUIC with Ed25519 authentication for exposing services behind NAT and restrictive firewalls.",
+        "url": "https://andriykohut.github.io/hawse/",
+        "codeRepository": "https://github.com/andriykohut/hawse",
+        "programmingLanguage": "Rust",
+        "author": {
+          "@id": "https://andriykohut.github.io/#person"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "spud",
+        "description": "Cross-platform dual-pane file manager designed for fast, keyboard-driven workflows across Windows, macOS, and Linux.",
+        "codeRepository": "https://github.com/andriykohut/spud",
+        "programmingLanguage": "Rust",
+        "author": {
+          "@id": "https://andriykohut.github.io/#person"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "leash",
+        "description": "CLI tool that runs any command unchanged and kills every process it spawned on exit, including detached children.",
+        "codeRepository": "https://github.com/andriykohut/leash",
+        "author": {
+          "@id": "https://andriykohut.github.io/#person"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "denyd",
+        "description": "Lightweight log-based IP banning daemon for Linux servers enforced directly via nftables.",
+        "codeRepository": "https://github.com/andriykohut/denyd",
+        "programmingLanguage": "Go",
+        "author": {
+          "@id": "https://andriykohut.github.io/#person"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "klats",
+        "description": "Free, offline local-network testing system built for school computer labs with zero internet required.",
+        "url": "https://andriykohut.github.io/klats/",
+        "codeRepository": "https://github.com/andriykohut/klats",
+        "programmingLanguage": "TypeScript",
+        "author": {
+          "@id": "https://andriykohut.github.io/#person"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "promin",
+        "description": "Serverless local-network screen broadcasting application for Windows 11 classrooms over LAN.",
+        "url": "https://andriykohut.github.io/promin/",
+        "codeRepository": "https://github.com/andriykohut/promin",
+        "programmingLanguage": "C#",
+        "author": {
+          "@id": "https://andriykohut.github.io/#person"
+        }
+      }
     ]
   }
   </script>
@@ -132,8 +251,8 @@
           </p>
 
           <div class="cta-row">
-            <a class="cta-btn cta-btn--primary" href="https://github.com/andriykohut" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-            <a class="cta-btn cta-btn--cobalt" href="https://www.linkedin.com/in/akohut" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+            <a class="cta-btn cta-btn--primary" href="https://github.com/andriykohut" target="_blank" rel="me noopener noreferrer">GitHub &#8599;</a>
+            <a class="cta-btn cta-btn--cobalt" href="https://www.linkedin.com/in/akohut" target="_blank" rel="me noopener noreferrer">LinkedIn &#8599;</a>
             <button class="cta-btn cta-btn--paper" type="button" data-copy-email data-email="kogut.andriy@gmail.com">Copy Email</button>
           </div>
         </div>
@@ -192,8 +311,8 @@
       <!-- Plain print/CV contact strip (hidden in default weird view, shown in Boring CV Mode & print) -->
       <p class="cv-contact-line">
         Lviv, Ukraine &middot; <a href="mailto:kogut.andriy@gmail.com">kogut.andriy@gmail.com</a> &middot;
-        <a href="https://github.com/andriykohut">github.com/andriykohut</a> &middot;
-        <a href="https://www.linkedin.com/in/akohut">linkedin.com/in/akohut</a>
+        <a href="https://github.com/andriykohut" rel="me">github.com/andriykohut</a> &middot;
+        <a href="https://www.linkedin.com/in/akohut" rel="me">linkedin.com/in/akohut</a>
       </p>
     </section>
 
@@ -368,8 +487,8 @@ leash: killed 2 leftover processes: node (4120), sleep (4125)</code></pre>
             Free, offline testing system built for school computer labs. Teachers run exams from a single host program while students answer from any web browser over the local school network&mdash;no cloud or internet required.
           </p>
           <div class="card-foot">
-            <span class="card-meta">Zero internet &middot; Any browser</span>
             <a class="card-link" href="https://github.com/andriykohut/klats" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+            <a class="card-link card-link--alt" href="https://andriykohut.github.io/klats/" target="_blank" rel="noopener noreferrer">Site &#8599;</a>
           </div>
         </article>
 
@@ -391,8 +510,8 @@ leash: killed 2 leftover processes: node (4120), sleep (4125)</code></pre>
             Serverless local-network screen broadcasting application for Windows 11 classrooms. Mirrors a presenter&rsquo;s screen to every PC in a room over LAN with zero internet connection or central server.
           </p>
           <div class="card-foot">
-            <span class="card-meta">Classroom LAN &middot; No cloud</span>
             <a class="card-link" href="https://github.com/andriykohut/promin" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+            <a class="card-link card-link--alt" href="https://andriykohut.github.io/promin/" target="_blank" rel="noopener noreferrer">Site &#8599;</a>
           </div>
         </article>
 
@@ -521,8 +640,8 @@ leash: killed 2 leftover processes: node (4120), sleep (4125)</code></pre>
           <a class="contact-email" href="mailto:kogut.andriy@gmail.com">kogut.andriy@<wbr>gmail.com</a>
           <div class="contact-buttons">
             <button class="cta-btn cta-btn--ink" type="button" data-copy-email data-email="kogut.andriy@gmail.com">Copy Email</button>
-            <a class="cta-btn cta-btn--cobalt" href="https://www.linkedin.com/in/akohut" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
-            <a class="cta-btn cta-btn--paper" href="https://github.com/andriykohut" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+            <a class="cta-btn cta-btn--cobalt" href="https://www.linkedin.com/in/akohut" target="_blank" rel="me noopener noreferrer">LinkedIn &#8599;</a>
+            <a class="cta-btn cta-btn--paper" href="https://github.com/andriykohut" target="_blank" rel="me noopener noreferrer">GitHub &#8599;</a>
           </div>
         </div>
       </div>
