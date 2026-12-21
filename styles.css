@@ -647,6 +647,8 @@ a {
 
 .starburst-label {
   grid-area: 1 / 1;
+  position: relative;
+  z-index: 1;
   color: var(--ink);
   font-size: 11px;
   line-height: 1.15;
@@ -1171,7 +1173,7 @@ a {
   opacity: 0.72;
 }
 
-.career-role strong {
+.career-role > strong {
   display: block;
   font-size: 15px;
   margin-bottom: 4px;
@@ -1437,7 +1439,12 @@ a {
   padding: 36px 32px;
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: 18px;
+}
+
+.not-found-card .cli-snippet {
+  width: 100%;
 }
 
 .not-found-code {
@@ -1463,6 +1470,14 @@ a {
 body.leashed [data-leashable] {
   transform: rotate(0deg) translate(0, 0) !important;
   box-shadow: 3px 3px 0 rgba(244, 240, 230, 0.35) !important;
+}
+
+body.leashed .riso-stamp--star {
+  box-shadow: none !important;
+}
+
+body.leashed .ctrl-btn--cv {
+  transform: rotate(0deg);
 }
 
 body.leashed .surname {
