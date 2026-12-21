@@ -1,106 +1,552 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700,400italic' rel='stylesheet' type='text/css'>
-  <link rel="stylesheet" type="text/css" href="http://andriykohut.github.io/theme/css/style.min.css">
-  <link rel="stylesheet" type="text/css" href="http://andriykohut.github.io/theme/css/pygments.min.css">
-  <link rel="stylesheet" type="text/css" href="http://andriykohut.github.io/theme/css/font-awesome.min.css">
-  <link href="http://andriykohut.github.io/feeds/all.atom.xml" type="application/atom+xml" rel="alternate" title="HOKAI! Atom">
-  <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
-  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andrii Kohut — Software Engineer</title>
+  <meta name="description" content="Andrii Kohut — Forward Deployed Engineer at Stronghold AI in Lviv. ~15 years shipping backend systems, security &amp; infra tooling in Python, JS, Go, and AI-assisted systems utilities.">
+  <meta name="author" content="Andrii Kohut">
+  <meta name="theme-color" content="#0b0b0e">
+  <link rel="canonical" href="https://andriykohut.github.io/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="index, follow" />
-  <meta name="author" content="Andriy Kogut" />
-  <meta name="description" content="Stuff I find interesting and useful" />
-<meta property="og:site_name" content="HOKAI!"/>
-<meta property="og:type" content="blog"/>
-<meta property="og:title" content="HOKAI!"/>
-<meta property="og:description" content="Stuff I find interesting and useful"/>
-<meta property="og:locale" content="en_US"/>
-<meta property="og:url" content="http://andriykohut.github.io"/>
-<meta property="og:image" content="https://lh3.googleusercontent.com/D_nTcNrJlLAGy7N4yNuUkGo6TNqIqolUW3J2sOyZJAU=w680-h861-no">
-  <title>HOKAI!</title>
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Andrii Kohut">
+  <meta property="og:title" content="Andrii Kohut — Software Engineer">
+  <meta property="og:description" content="Forward Deployed Engineer @ Stronghold AI · Python, JS, Go &amp; AI-assisted development · leash, hawse, denyd, klats, promin, spud.">
+  <meta property="og:url" content="https://andriykohut.github.io/">
+  <meta property="og:image" content="https://andriykohut.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Andrii Kohut — Midnight Risograph portfolio preview">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Andrii Kohut — Software Engineer">
+  <meta name="twitter:description" content="Forward Deployed Engineer @ Stronghold AI · Python, JS, Go &amp; AI-assisted development · Lviv, Ukraine.">
+  <meta name="twitter:image" content="https://andriykohut.github.io/og-image.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Andrii Kohut",
+    "url": "https://andriykohut.github.io/",
+    "image": "https://andriykohut.github.io/og-image.png",
+    "email": "mailto:kogut.andriy@gmail.com",
+    "jobTitle": "Forward Deployed Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Stronghold AI"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lviv",
+      "addressCountry": "UA"
+    },
+    "sameAs": [
+      "https://github.com/andriykohut",
+      "https://www.linkedin.com/in/akohut"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <aside>
-    <div>
-      <a href="http://andriykohut.github.io">
-        <img src="https://lh3.googleusercontent.com/D_nTcNrJlLAGy7N4yNuUkGo6TNqIqolUW3J2sOyZJAU=w680-h861-no" alt="Hokai!" title="Hokai!">
-      </a>
-      <h1><a href="http://andriykohut.github.io">Hokai!</a></h1>
-      <p>Just some python hacker</p>
-      <nav>
-        <ul class="list">
-          <li><a href="/about" target="_blank">about</a></li>
-          <li><a href="/contact" target="_blank">contact</a></li>
-        </ul>
-      </nav>
-      <ul class="social">
-        <li><a class="sc-linkedin" href="https://ua.linkedin.com/in/akohut" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-        <li><a class="sc-github" href="https://github.com/andriykohut" target="_blank"><i class="fa fa-github"></i></a></li>
-      </ul>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Boring CV Mode Banner (visible only in body.boring-mode) -->
+  <div id="cv-banner" class="cv-banner" role="region" aria-label="Boring CV Mode controls">
+    <span class="cv-banner-text">You are viewing <strong>Boring CV Mode</strong>.</span>
+    <div class="cv-banner-actions">
+      <button id="cv-print-btn" class="cv-banner-btn" type="button">Print / Save PDF</button>
+      <button id="cv-exit-btn" class="cv-banner-btn cv-banner-btn--primary" type="button">&larr; Back to the weird version</button>
     </div>
-  </aside>
-  <main>
-    <nav>
-      <a href="http://andriykohut.github.io">Home</a>
-      <a href="http://andriykohut.github.io/feeds/all.atom.xml">Atom</a>
-    </nav>
+  </div>
 
-<article>
-  <header>
-    <h2><a href="http://andriykohut.github.io/simple-python-progress-bar.html#simple-python-progress-bar">Simple python progress bar</a></h2>
-    <p>
-      Posted on Fri 31 July 2015 in <a href="http://andriykohut.github.io/category/python.html">Python</a> &#8226;
-Tagged with
-      <a href="http://andriykohut.github.io/tag/progressbar.html">progressbar</a>,      <a href="http://andriykohut.github.io/tag/python.html">python</a>,      <a href="http://andriykohut.github.io/tag/eyecandy.html">eyecandy</a>      &#8226; <a href="http://andriykohut.github.io/simple-python-progress-bar.html#disqus_thread">Leave a comment</a>
-    </p>
+  <!-- Top Kinetic Ribbon -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span>PYTHON &middot; JAVASCRIPT &middot; GO &middot; AI-ASSISTED DEVELOPMENT &middot; STRONGHOLD AI &middot; BUZZFEED INFRA &middot; LVIV, UKRAINE &middot;&nbsp;</span>
+      <span>PYTHON &middot; JAVASCRIPT &middot; GO &middot; AI-ASSISTED DEVELOPMENT &middot; STRONGHOLD AI &middot; BUZZFEED INFRA &middot; LVIV, UKRAINE &middot;&nbsp;</span>
+      <span>PYTHON &middot; JAVASCRIPT &middot; GO &middot; AI-ASSISTED DEVELOPMENT &middot; STRONGHOLD AI &middot; BUZZFEED INFRA &middot; LVIV, UKRAINE &middot;&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- Sticky Brutalist Utility Strip -->
+  <header class="utility-bar">
+    <div class="utility-inner">
+      <div class="utility-meta">
+        <span class="reg-mark" aria-hidden="true">&#8853;</span>
+        <span class="utility-loc">LVIV, UA</span>
+        <span class="utility-sep" aria-hidden="true">//</span>
+        <time id="lviv-clock" class="utility-clock" aria-label="Current local time in Lviv">--:-- EET</time>
+      </div>
+
+      <nav class="utility-nav" aria-label="Primary sections">
+        <a href="#stack">STACK</a>
+        <a href="#work">WORK</a>
+        <a href="#career">CAREER</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+
+      <div class="utility-controls">
+        <button id="leash-toggle" class="ctrl-btn ctrl-btn--leash" type="button" aria-pressed="false" title="Snap every tilted element into strict alignment">[LEASH]</button>
+        <button id="cv-toggle" class="ctrl-btn ctrl-btn--cv" type="button" aria-pressed="false" title="Switch to plain printable resume mode">Boring CV Mode</button>
+      </div>
+    </div>
   </header>
-  <div>
-      <p>How to create simple python progress bar without any external libraries</p>
-      <a class="btn" href="http://andriykohut.github.io/simple-python-progress-bar.html#simple-python-progress-bar">Continue reading</a>
-  </div>
-</article>
 
-  <div class="pagination">
-  </div>
+  <!-- Vertical Print-Shop Side Rail -->
+  <aside class="side-rail" aria-hidden="true">
+    <span>49.84&deg;N 24.03&deg;E // LVIV</span>
+    <span class="rail-dot">&#9670;</span>
+    <span>ANDRIIKOHUT.GITHUB.IO // EDITION 2026</span>
+  </aside>
 
-    <footer>
-<p>
-  &copy; Andriy Kogut 2015 - This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>
-</p>
-<p>Built using <a href="http://getpelican.com" target="_blank">Pelican</a> - <a href="https://github.com/alexandrevicenzi/flex" target="_blank">Flex</a> theme by <a href="http://alexandrevicenzi.com" target="_blank">Alexandre Vicenzi</a></p><p>
-  <a rel="license"
-     href="http://creativecommons.org/licenses/by-sa/4.0/"
-     target="_blank">
-    <img alt="Creative Commons License"
-         title="Creative Commons License"
-         style="border-width:0"
-         src="https://i.creativecommons.org/l/by-sa/4.0/80x15.png"
-         width="80"
-         height="15"/>
-  </a>
-</p>    </footer>
+  <main id="main" class="page-shell">
+
+    <!-- ================= HERO COLLAGE ================= -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero-grid">
+        <div class="hero-primary">
+          <div class="eyebrow-row">
+            <span class="issue-chip">ISSUE 2026 // PERSONAL INDEX</span>
+            <span class="eyebrow-note">NO TEMPLATE &middot; HAND-ASSEMBLED</span>
+          </div>
+
+          <h1 id="hero-name" class="hero-name">
+            <span class="hero-first">ANDRII</span>
+            <em class="surname" data-leashable>Kohut</em>
+          </h1>
+
+          <p class="hero-bio">
+            Software engineer in Lviv with <strong>~15 years in tech</strong> building pragmatic backend services, site infrastructure, web security tooling, and odd-but-useful systems utilities. Hands-on every day in <mark class="hl hl--vermilion">Python, JavaScript, and Go</mark>, and unusually effective at <mark class="hl hl--lime">AI-assisted development</mark> to architect, verify, and ship real software across Rust, TypeScript, and C#.
+          </p>
+
+          <div class="cta-row">
+            <a class="cta-btn cta-btn--primary" href="https://github.com/andriykohut" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+            <a class="cta-btn cta-btn--cobalt" href="https://www.linkedin.com/in/akohut" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+            <button class="cta-btn cta-btn--paper" type="button" data-copy-email data-email="kogut.andriy@gmail.com">Copy Email</button>
+          </div>
+        </div>
+
+        <div class="hero-aside">
+          <div class="dossier-card" data-leashable>
+            <div class="dossier-head">
+              <span>STATUS // LIVE</span>
+              <span class="dossier-dot" aria-hidden="true"></span>
+            </div>
+            <dl class="dossier-list">
+              <div>
+                <dt>NOW</dt>
+                <dd><strong>Forward Deployed Engineer</strong><br>@ Stronghold AI</dd>
+              </div>
+              <div>
+                <dt>BASE</dt>
+                <dd>Lviv, Ukraine</dd>
+              </div>
+              <div>
+                <dt>CORE</dt>
+                <dd>Python &middot; JavaScript &middot; Go</dd>
+              </div>
+              <div>
+                <dt>AI-DEV</dt>
+                <dd>Rust &middot; TypeScript &middot; C#</dd>
+              </div>
+              <div>
+                <dt>TENURE</dt>
+                <dd>~15 yrs tech (13+ yrs SWE)</dd>
+              </div>
+              <div>
+                <dt>SPEAKS</dt>
+                <dd>Ukrainian &middot; English</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="sticker-cluster" aria-label="Interactive decorative print stamps">
+            <button class="riso-stamp riso-stamp--star" type="button" data-stamp data-leashable title="Click to nudge stamp">
+              <svg class="starburst-svg" viewBox="0 0 120 120" width="96" height="96" aria-hidden="true">
+                <polygon points="60,2 71,20 92,10 92,31 114,32 103,51 119,65 100,76 108,97 86,98 84,119 64,109 50,119 42,99 20,103 24,81 5,74 18,56 7,37 28,33 27,12 48,19" fill="currentColor"/>
+              </svg>
+              <span class="starburst-label">~15 YRS<br>SHIPPING</span>
+            </button>
+            <button class="riso-stamp riso-stamp--pill" type="button" data-stamp data-leashable title="Click to nudge stamp">
+              OPEN TO INTERESTING PROBLEMS
+            </button>
+            <button class="riso-stamp riso-stamp--mono" type="button" data-stamp data-leashable title="Click to nudge stamp">
+              ZERO TRACKERS // STATIC HTML
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plain print/CV contact strip (hidden in default weird view, shown in Boring CV Mode & print) -->
+      <p class="cv-contact-line">
+        Lviv, Ukraine &middot; <a href="mailto:kogut.andriy@gmail.com">kogut.andriy@gmail.com</a> &middot;
+        <a href="https://github.com/andriykohut">github.com/andriykohut</a> &middot;
+        <a href="https://www.linkedin.com/in/akohut">linkedin.com/in/akohut</a>
+      </p>
+    </section>
+
+    <!-- ================= SEC 01: CAPABILITIES & STACK STRIP ================= -->
+    <section id="stack" class="section stack-section" aria-labelledby="stack-heading">
+      <div class="sec-header">
+        <span class="sec-num">SEC 01</span>
+        <h2 id="stack-heading" class="sec-title">STACK &amp; <em>Capabilities</em></h2>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="stack-poster" data-leashable>
+        <div class="stack-cell stack-cell--core">
+          <span class="cell-label">01 // CORE STACK</span>
+          <ul class="big-tokens">
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>Go</li>
+          </ul>
+          <p class="cell-note">Daily hands-on engineering across backend services, event-driven systems, web security, and site infrastructure.</p>
+        </div>
+
+        <div class="stack-cell stack-cell--ai">
+          <span class="cell-label">02 // ALSO SHIPPING WITH (AI-ASSISTED)</span>
+          <ul class="big-tokens big-tokens--alt">
+            <li>Rust</li>
+            <li>TypeScript</li>
+            <li>C#</li>
+          </ul>
+          <p class="cell-note">Strong AI-assisted development workflow: pairing systems intuition and strict verification with modern coding agents to ship fast in any ecosystem.</p>
+        </div>
+
+        <div class="stack-cell stack-cell--focus">
+          <span class="cell-label">03 // FOCUS AREAS</span>
+          <ul class="focus-tags">
+            <li>Event-Driven Systems</li>
+            <li>Backend &amp; Site Infrastructure</li>
+            <li>Web Security</li>
+            <li>Monitoring &amp; Ops Tooling</li>
+            <li>AI-Assisted Engineering</li>
+            <li>Local-First &amp; Systems Utilities</li>
+            <li>Linux &amp; Networking</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DIAGONAL TAPE DIVIDER ================= -->
+    <div class="tape-divider" data-leashable aria-hidden="true">
+      <span>&#10022; SELECTED TOOLS, DAEMONS &amp; OFFLINE UTILITIES &mdash; 06 REPOSITORIES &#10022;</span>
+    </div>
+
+    <!-- ================= SEC 02: SELECTED PROJECTS (6 CARDS) ================= -->
+    <section id="work" class="section work-section" aria-labelledby="work-heading">
+      <div class="sec-header">
+        <span class="sec-num">SEC 02</span>
+        <h2 id="work-heading" class="sec-title">SELECTED <em>Work</em> <span class="count-badge">/ 06</span></h2>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </div>
+      <p class="sec-intro">Systems utilities, networking daemons, and zero-cloud local-network apps built to solve real annoyances cleanly.</p>
+
+      <div class="projects-grid">
+
+        <!-- 01: leash -->
+        <article class="project-card card--paper card--featured" data-leashable style="--tilt: -1.6deg;">
+          <div class="card-top">
+            <span class="card-index">01</span>
+            <ul class="card-tags">
+              <li>CLI</li>
+              <li>Process Tree</li>
+              <li>macOS / Linux</li>
+            </ul>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/andriykohut/leash" target="_blank" rel="noopener noreferrer">leash <span class="arrow" aria-hidden="true">&#8599;</span></a>
+          </h3>
+          <p class="card-desc">
+            Runs any command unchanged and kills every process it spawned when it exits&mdash;including detached children. Built to stop dev servers, e2e runners, browsers, and AI coding agents from leaking orphan processes.
+          </p>
+          <pre class="cli-snippet"><code>$ brew install andriykohut/tap/leash
+$ leash npm test
+leash: killed 2 leftover processes: node (4120), sleep (4125)</code></pre>
+          <div class="card-foot">
+            <span class="card-meta">Homebrew &middot; APT &middot; RPM &middot; Binaries</span>
+            <a class="card-link" href="https://github.com/andriykohut/leash" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </article>
+
+        <!-- 02: hawse -->
+        <article class="project-card card--lime" data-leashable style="--tilt: 1.8deg;">
+          <div class="card-top">
+            <span class="card-index">02</span>
+            <ul class="card-tags">
+              <li>Rust</li>
+              <li>QUIC</li>
+              <li>Ed25519</li>
+              <li>Networking</li>
+            </ul>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/andriykohut/hawse" target="_blank" rel="noopener noreferrer">hawse <span class="arrow" aria-hidden="true">&#8599;</span></a>
+          </h3>
+          <p class="card-desc">
+            Reverse TCP and UDP tunnel over QUIC with Ed25519 authentication. Exposes local or internal services sitting behind NAT and restrictive firewalls without requiring inbound port forwarding.
+          </p>
+          <div class="card-foot">
+            <a class="card-link" href="https://github.com/andriykohut/hawse" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+            <a class="card-link card-link--alt" href="https://andriykohut.github.io/hawse/" target="_blank" rel="noopener noreferrer">Docs &#8599;</a>
+          </div>
+        </article>
+
+        <!-- 03: denyd -->
+        <article class="project-card card--ink-cobalt" data-leashable style="--tilt: -1.2deg;">
+          <div class="card-top">
+            <span class="card-index">03</span>
+            <ul class="card-tags">
+              <li>Go</li>
+              <li>Linux</li>
+              <li>nftables</li>
+              <li>Security</li>
+            </ul>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/andriykohut/denyd" target="_blank" rel="noopener noreferrer">denyd <span class="arrow" aria-hidden="true">&#8599;</span></a>
+          </h3>
+          <p class="card-desc">
+            Log-based IP banning daemon for Linux servers, enforced directly via <code>nftables</code>. Lightweight, straightforward intrusion response without legacy firewall sprawl or heavy dependencies.
+          </p>
+          <div class="card-foot">
+            <span class="card-meta">Linux daemon &middot; Direct nftables</span>
+            <a class="card-link" href="https://github.com/andriykohut/denyd" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </article>
+
+        <!-- 04: klats -->
+        <article class="project-card card--vermilion" data-leashable style="--tilt: 1.5deg;">
+          <div class="card-top">
+            <span class="card-index">04</span>
+            <ul class="card-tags">
+              <li>TypeScript</li>
+              <li>Offline</li>
+              <li>LAN</li>
+              <li>Education</li>
+            </ul>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/andriykohut/klats" target="_blank" rel="noopener noreferrer">klats <span class="arrow" aria-hidden="true">&#8599;</span></a>
+          </h3>
+          <p class="card-desc">
+            Free, offline testing system built for school computer labs. Teachers run exams from a single host program while students answer from any web browser over the local school network&mdash;no cloud or internet required.
+          </p>
+          <div class="card-foot">
+            <span class="card-meta">Zero internet &middot; Any browser</span>
+            <a class="card-link" href="https://github.com/andriykohut/klats" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </article>
+
+        <!-- 05: promin -->
+        <article class="project-card card--cobalt" data-leashable style="--tilt: -1.9deg;">
+          <div class="card-top">
+            <span class="card-index">05</span>
+            <ul class="card-tags">
+              <li>C#</li>
+              <li>Windows 11</li>
+              <li>LAN</li>
+              <li>Zero-Server</li>
+            </ul>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/andriykohut/promin" target="_blank" rel="noopener noreferrer">promin <span class="arrow" aria-hidden="true">&#8599;</span></a>
+          </h3>
+          <p class="card-desc">
+            Serverless local-network screen broadcasting application for Windows 11 classrooms. Mirrors a presenter&rsquo;s screen to every PC in a room over LAN with zero internet connection or central server.
+          </p>
+          <div class="card-foot">
+            <span class="card-meta">Classroom LAN &middot; No cloud</span>
+            <a class="card-link" href="https://github.com/andriykohut/promin" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </article>
+
+        <!-- 06: spud -->
+        <article class="project-card card--ink-lime" data-leashable style="--tilt: 1.3deg;">
+          <div class="card-top">
+            <span class="card-index">06</span>
+            <ul class="card-tags">
+              <li>Rust</li>
+              <li>Desktop</li>
+              <li>Cross-Platform</li>
+            </ul>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/andriykohut/spud" target="_blank" rel="noopener noreferrer">spud <span class="arrow" aria-hidden="true">&#8599;</span></a>
+          </h3>
+          <p class="card-desc">
+            Dual-pane file manager designed from the ground up for fast, keyboard-driven workflows across Windows, macOS, and Linux.
+          </p>
+          <div class="card-foot">
+            <span class="card-meta">Windows &middot; macOS &middot; Linux</span>
+            <a class="card-link" href="https://github.com/andriykohut/spud" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= SEC 03: EXPERIENCE LEDGER ================= -->
+    <section id="career" class="section career-section" aria-labelledby="career-heading">
+      <div class="sec-header">
+        <span class="sec-num">SEC 03</span>
+        <h2 id="career-heading" class="sec-title">EXPERIENCE <em>Ledger</em> <span class="count-badge">~15 YRS</span></h2>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </div>
+
+      <ol class="career-ledger">
+        <li class="career-row career-row--current">
+          <div class="career-dates">Mar 2026 &ndash; Present</div>
+          <div class="career-org">
+            <h3>Stronghold AI</h3>
+            <span class="career-loc">Lviv, Ukraine</span>
+          </div>
+          <div class="career-role">
+            <strong>Forward Deployed Engineer</strong>
+            <p>Embedded engineering at the intersection of AI systems, customer deployments, and rapid production delivery.</p>
+          </div>
+        </li>
+
+        <li class="career-row">
+          <div class="career-dates">Feb 2024 &ndash; Jan 2026<br><span class="sub-date">+ Dec 2022 &ndash; Mar 2023</span></div>
+          <div class="career-org">
+            <h3>AKQA Leap</h3>
+            <span class="career-loc">Remote / Ukraine</span>
+          </div>
+          <div class="career-role">
+            <strong>Software Engineer</strong>
+            <p>Two stints totaling ~2.5 years shipping production backend and web engineering systems.</p>
+          </div>
+        </li>
+
+        <li class="career-row">
+          <div class="career-dates">Apr 2023 &ndash; Feb 2024</div>
+          <div class="career-org">
+            <h3>GlobalLogic</h3>
+            <span class="career-loc">Lviv, Ukraine</span>
+          </div>
+          <div class="career-role">
+            <strong>Senior Software Engineer</strong>
+            <p>Senior backend and platform engineering.</p>
+          </div>
+        </li>
+
+        <li class="career-row">
+          <div class="career-dates">Jun 2021 &ndash; Nov 2022<br><span class="sub-date">+ Apr 2019 &ndash; Apr 2020</span></div>
+          <div class="career-org">
+            <h3>MADE.COM</h3>
+            <span class="career-loc">Lviv, Ukraine</span>
+          </div>
+          <div class="career-role">
+            <strong>Software Engineer</strong>
+            <p>Direct software engineering role following an earlier year on the general backoffice team at Made.com.</p>
+          </div>
+        </li>
+
+        <li class="career-row">
+          <div class="career-dates">Mar 2015 &ndash; May 2021<br><span class="sub-date">6 yrs 3 mos</span></div>
+          <div class="career-org">
+            <h3>Lohika</h3>
+            <span class="career-loc">Lviv, Ukraine</span>
+          </div>
+          <div class="career-role">
+            <strong>Senior Software Engineer</strong>
+            <ul class="career-subroles">
+              <li><span>Jul 2020 &ndash; May 2021</span> Senior Software Engineer</li>
+              <li><span>Mar 2016 &ndash; Jul 2020</span> Senior Software Engineering &mdash; <strong>BuzzFeed Site Infra</strong></li>
+              <li><span>Mar 2015 &ndash; Mar 2016</span> Software Engineer &mdash; <strong>BuzzFeed Web Security Squad</strong></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="career-row">
+          <div class="career-dates">Jun 2013 &ndash; Mar 2015</div>
+          <div class="career-org">
+            <h3>SoftServe</h3>
+            <span class="career-loc">Lviv, Ukraine</span>
+          </div>
+          <div class="career-role">
+            <strong>Software Engineer</strong>
+            <p>Built and maintained internal monitoring and operations tooling on <strong>Cisco MonOps/Tools</strong>.</p>
+          </div>
+        </li>
+
+        <li class="career-row">
+          <div class="career-dates">2011 &ndash; 2013</div>
+          <div class="career-org">
+            <h3>Nadra Bank</h3>
+            <span class="career-loc">Lviv, Ukraine</span>
+          </div>
+          <div class="career-role">
+            <strong>Senior Specialist, Department of IT Support</strong>
+            <p>IT infrastructure operations and support before transitioning full-time into software engineering.</p>
+          </div>
+        </li>
+      </ol>
+
+      <!-- Understated Background Strip -->
+      <div class="background-strip">
+        <div class="bg-item">
+          <span class="bg-label">LANGUAGES</span>
+          <span class="bg-val">Ukrainian (Native / Bilingual) &middot; English (Full Professional)</span>
+        </div>
+        <div class="bg-item">
+          <span class="bg-label">EDUCATION</span>
+          <span class="bg-val">Master&rsquo;s Degree, Lviv Institute of Banking (2007&ndash;2011)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEC 04: CONTACT & COLOPHON POSTER ================= -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="contact-poster" data-leashable>
+        <div class="contact-kicker">SEC 04 // REACH OUT</div>
+        <h2 id="contact-heading" class="contact-title">WANT TO BUILD SOMETHING<br>OR <em>Hire Me?</em></h2>
+        <p class="contact-sub">Always glad to talk about hard engineering problems, interesting roles, systems tooling, or AI-assisted workflows.</p>
+
+        <div class="contact-actions">
+          <a class="contact-email" href="mailto:kogut.andriy@gmail.com">kogut.andriy@gmail.com</a>
+          <div class="contact-buttons">
+            <button class="cta-btn cta-btn--ink" type="button" data-copy-email data-email="kogut.andriy@gmail.com">Copy Email</button>
+            <a class="cta-btn cta-btn--cobalt" href="https://www.linkedin.com/in/akohut" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+            <a class="cta-btn cta-btn--paper" href="https://github.com/andriykohut" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
-<script type="application/ld+json">
-{
-  "@context" : "http://schema.org",
-  "@type" : "Blog",
-  "name": " HOKAI! ",
-  "url" : "http://andriykohut.github.io",
-  "image": "https://lh3.googleusercontent.com/D_nTcNrJlLAGy7N4yNuUkGo6TNqIqolUW3J2sOyZJAU=w680-h861-no",
-  "description": "Stuff I find interesting and useful"
-}
-</script><script type="text/javascript">
-    var disqus_shortname = 'andriykohutgithubio';
-    (function () {
-        var s = document.createElement('script'); s.async = true;
-        s.type = 'text/javascript';
-        s.src = '//' + disqus_shortname + '.disqus.com/count.js';
-        (document.getElementsByTagName('HEAD')[0] || document.getElementsByTagName('BODY')[0]).appendChild(s);
-    }());
-</script>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div class="colophon-left">
+        <span>&copy; 2026 Andrii Kohut &middot; Lviv, Ukraine</span>
+        <span class="colophon-sep" aria-hidden="true">//</span>
+        <span>Static HTML/CSS/JS &middot; Zero trackers</span>
+      </div>
+      <div class="colophon-right">
+        <span id="cursor-coords" class="cursor-coords" aria-hidden="true">XY: ----, ----</span>
+        <button class="colophon-link" type="button" data-trigger-leash>[LEASH]</button>
+        <button class="colophon-link" type="button" data-trigger-cv>Boring CV Mode</button>
+      </div>
+    </div>
+  </footer>
+
+  <div id="leash-toast" class="leash-toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
