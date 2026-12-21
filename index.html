@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Andrii Kohut">
   <meta property="og:title" content="Andrii Kohut — Software Engineer">
-  <meta property="og:description" content="Forward Deployed Engineer @ Stronghold AI · Python, JS, Go &amp; AI-assisted development · leash, hawse, denyd, klats, promin, spud.">
+  <meta property="og:description" content="Forward Deployed Engineer @ Stronghold AI · Python, JS, Go &amp; AI-assisted development · hawse, spud, leash, denyd, klats, promin.">
   <meta property="og:url" content="https://andriykohut.github.io/">
   <meta property="og:image" content="https://andriykohut.github.io/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -257,10 +257,55 @@
 
       <div class="projects-grid">
 
-        <!-- 01: leash -->
+        <!-- 01: hawse -->
         <article class="project-card card--paper card--featured" data-leashable style="--tilt: -1.6deg;">
           <div class="card-top">
             <span class="card-index">01</span>
+            <ul class="card-tags">
+              <li>Rust</li>
+              <li>QUIC</li>
+              <li>Ed25519</li>
+              <li>Networking</li>
+            </ul>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/andriykohut/hawse" target="_blank" rel="noopener noreferrer">hawse <span class="arrow" aria-hidden="true">&#8599;</span></a>
+          </h3>
+          <p class="card-desc">
+            Reverse TCP and UDP tunnel over QUIC with Ed25519 authentication. Exposes local or internal services sitting behind NAT and restrictive firewalls without requiring inbound port forwarding.
+          </p>
+          <div class="card-foot">
+            <a class="card-link" href="https://github.com/andriykohut/hawse" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+            <a class="card-link card-link--alt" href="https://andriykohut.github.io/hawse/" target="_blank" rel="noopener noreferrer">Docs &#8599;</a>
+          </div>
+        </article>
+
+        <!-- 02: spud -->
+        <article class="project-card card--lime" data-leashable style="--tilt: 1.8deg;">
+          <div class="card-top">
+            <span class="card-index">02</span>
+            <ul class="card-tags">
+              <li>Rust</li>
+              <li>Desktop</li>
+              <li>Cross-Platform</li>
+            </ul>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/andriykohut/spud" target="_blank" rel="noopener noreferrer">spud <span class="arrow" aria-hidden="true">&#8599;</span></a>
+          </h3>
+          <p class="card-desc">
+            Dual-pane file manager designed from the ground up for fast, keyboard-driven workflows across Windows, macOS, and Linux.
+          </p>
+          <div class="card-foot">
+            <span class="card-meta">Windows &middot; macOS &middot; Linux</span>
+            <a class="card-link" href="https://github.com/andriykohut/spud" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </article>
+
+        <!-- 03: leash -->
+        <article class="project-card card--ink-cobalt" data-leashable style="--tilt: -1.2deg;">
+          <div class="card-top">
+            <span class="card-index">03</span>
             <ul class="card-tags">
               <li>CLI</li>
               <li>Process Tree</li>
@@ -282,33 +327,10 @@ leash: killed 2 leftover processes: node (4120), sleep (4125)</code></pre>
           </div>
         </article>
 
-        <!-- 02: hawse -->
-        <article class="project-card card--lime" data-leashable style="--tilt: 1.8deg;">
+        <!-- 04: denyd -->
+        <article class="project-card card--vermilion" data-leashable style="--tilt: 1.5deg;">
           <div class="card-top">
-            <span class="card-index">02</span>
-            <ul class="card-tags">
-              <li>Rust</li>
-              <li>QUIC</li>
-              <li>Ed25519</li>
-              <li>Networking</li>
-            </ul>
-          </div>
-          <h3 class="card-title">
-            <a href="https://github.com/andriykohut/hawse" target="_blank" rel="noopener noreferrer">hawse <span class="arrow" aria-hidden="true">&#8599;</span></a>
-          </h3>
-          <p class="card-desc">
-            Reverse TCP and UDP tunnel over QUIC with Ed25519 authentication. Exposes local or internal services sitting behind NAT and restrictive firewalls without requiring inbound port forwarding.
-          </p>
-          <div class="card-foot">
-            <a class="card-link" href="https://github.com/andriykohut/hawse" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-            <a class="card-link card-link--alt" href="https://andriykohut.github.io/hawse/" target="_blank" rel="noopener noreferrer">Docs &#8599;</a>
-          </div>
-        </article>
-
-        <!-- 03: denyd -->
-        <article class="project-card card--ink-cobalt" data-leashable style="--tilt: -1.2deg;">
-          <div class="card-top">
-            <span class="card-index">03</span>
+            <span class="card-index">04</span>
             <ul class="card-tags">
               <li>Go</li>
               <li>Linux</li>
@@ -328,10 +350,10 @@ leash: killed 2 leftover processes: node (4120), sleep (4125)</code></pre>
           </div>
         </article>
 
-        <!-- 04: klats -->
-        <article class="project-card card--vermilion" data-leashable style="--tilt: 1.5deg;">
+        <!-- 05: klats -->
+        <article class="project-card card--cobalt" data-leashable style="--tilt: -1.9deg;">
           <div class="card-top">
-            <span class="card-index">04</span>
+            <span class="card-index">05</span>
             <ul class="card-tags">
               <li>TypeScript</li>
               <li>Offline</li>
@@ -351,10 +373,10 @@ leash: killed 2 leftover processes: node (4120), sleep (4125)</code></pre>
           </div>
         </article>
 
-        <!-- 05: promin -->
-        <article class="project-card card--cobalt" data-leashable style="--tilt: -1.9deg;">
+        <!-- 06: promin -->
+        <article class="project-card card--ink-lime" data-leashable style="--tilt: 1.3deg;">
           <div class="card-top">
-            <span class="card-index">05</span>
+            <span class="card-index">06</span>
             <ul class="card-tags">
               <li>C#</li>
               <li>Windows 11</li>
@@ -371,28 +393,6 @@ leash: killed 2 leftover processes: node (4120), sleep (4125)</code></pre>
           <div class="card-foot">
             <span class="card-meta">Classroom LAN &middot; No cloud</span>
             <a class="card-link" href="https://github.com/andriykohut/promin" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-          </div>
-        </article>
-
-        <!-- 06: spud -->
-        <article class="project-card card--ink-lime" data-leashable style="--tilt: 1.3deg;">
-          <div class="card-top">
-            <span class="card-index">06</span>
-            <ul class="card-tags">
-              <li>Rust</li>
-              <li>Desktop</li>
-              <li>Cross-Platform</li>
-            </ul>
-          </div>
-          <h3 class="card-title">
-            <a href="https://github.com/andriykohut/spud" target="_blank" rel="noopener noreferrer">spud <span class="arrow" aria-hidden="true">&#8599;</span></a>
-          </h3>
-          <p class="card-desc">
-            Dual-pane file manager designed from the ground up for fast, keyboard-driven workflows across Windows, macOS, and Linux.
-          </p>
-          <div class="card-foot">
-            <span class="card-meta">Windows &middot; macOS &middot; Linux</span>
-            <a class="card-link" href="https://github.com/andriykohut/spud" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
           </div>
         </article>
 
