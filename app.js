@@ -93,7 +93,6 @@
     const cvExitBtn = doc.getElementById('cv-exit-btn');
     const toastEl = doc.getElementById('leash-toast');
     const clockEl = doc.getElementById('lviv-clock');
-    const coordsEl = doc.getElementById('cursor-coords');
 
     const copyButtons = Array.from(doc.querySelectorAll('[data-copy-email]') || []);
     const leashTriggers = Array.from(doc.querySelectorAll('[data-trigger-leash]') || []);
@@ -104,15 +103,10 @@
       typeof win.matchMedia === 'function' &&
       win.matchMedia('(prefers-reduced-motion: reduce)').matches
     );
-    const finePointer = Boolean(
-      typeof win.matchMedia === 'function' &&
-      win.matchMedia('(pointer: fine)').matches
-    );
 
     const cleanups = [];
     let toastTimer = null;
     let clockTimer = null;
-    let rafId = null;
 
     function addListener(target, event, handler) {
       if (!target || typeof target.addEventListener !== 'function') return;
@@ -274,22 +268,6 @@
       }
     }
 
-    // Desktop-only rAF-throttled XY cursor readout
-    if (coordsEl && finePointer && !reducedMotion) {
-      let lastX = 0;
-      let lastY = 0;
-      const onPointerMove = (ev) => {
-        lastX = Math.round(ev.clientX || 0);
-        lastY = Math.round(ev.clientY || 0);
-        if (rafId !== null) return;
-        rafId = win.requestAnimationFrame(() => {
-          coordsEl.textContent = `XY: ${String(lastX).padStart(4, '0')}, ${String(lastY).padStart(4, '0')}`;
-          rafId = null;
-        });
-      };
-      addListener(win, 'pointermove', onPointerMove);
-    }
-
     // Playful click nudge on decorative hero stamps
     if (!reducedMotion) {
       const angles = ['-7deg', '5deg', '-2deg', '9deg'];
@@ -308,10 +286,6 @@
       if (clockTimer !== null && typeof win.clearInterval === 'function') {
         win.clearInterval(clockTimer);
         clockTimer = null;
-      }
-      if (rafId !== null && typeof win.cancelAnimationFrame === 'function') {
-        win.cancelAnimationFrame(rafId);
-        rafId = null;
       }
       for (const fn of cleanups) fn();
       cleanups.length = 0;
